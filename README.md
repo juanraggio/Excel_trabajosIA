@@ -1,6 +1,5 @@
 # 📊 Mercado Laboral en Inteligencia Artificial: Análisis y Dashboard en Excel
 
-![Vista Previa del Dashboard](img/excel_dashboard_preview.png)
 
 ## 📌 Descripción del Proyecto
 Este proyecto analiza un conjunto de datos de **15,000 ofertas de empleo en Inteligencia Artificial**, evaluando salarios, niveles de experiencia, modalidades de trabajo remoto, distribución geográfica e industrias demandantes. La solución está construida de punta a punta en **Microsoft Excel**, integrando ingesta de datos crudos, automatización de transformaciones mediante fórmulas avanzadas, resolución de 10 preguntas de negocio centrales y la creación de un tablero ejecutivo interactivo.
